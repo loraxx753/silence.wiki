@@ -1,1 +1,1 @@
-In this setup, you'll make a Swagger UI client using the Chrome browser as the 
+In this setup, you'll make a Swagger UI client using the Chrome browser as the IDE
